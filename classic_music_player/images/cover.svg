@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800">
+<rect width="800" height="800" fill="#dedbd3"/>
+<circle cx="400" cy="400" r="270" fill="#b6b3aa"/>
+<circle cx="400" cy="400" r="195" fill="#33332f"/>
+<circle cx="400" cy="400" r="100" fill="#dedbd3"/>
+<circle cx="400" cy="400" r="22" fill="#33332f"/>
+<text x="400" y="120" text-anchor="middle" fill="#252522" font-family="Arial,sans-serif" font-size="28" letter-spacing="8">SOUNDS IN STILLNESS</text>
+<text x="400" y="700" text-anchor="middle" fill="#252522" font-family="Arial,sans-serif" font-size="24" letter-spacing="6">VOL. 01</text>
+</svg>

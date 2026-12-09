@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f5f4f0">
+  <title>Music — Classic Player</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="player-shell">
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="Music player home">MUSIC<span>.</span></a>
+      <p class="top-label">YOUR PERSONAL PLAYER</p>
+    </header>
+
+    <section class="main-layout" aria-label="Music player">
+      <div class="cover-wrap">
+        <img id="cover" src="images/cover.svg" alt="Album cover">
+        <div class="cover-caption"><span>NOW PLAYING</span><span id="track-number">01 / 03</span></div>
+      </div>
+
+      <div class="details">
+        <div class="track-info">
+          <p class="eyebrow">CURRENT TRACK</p>
+          <h1 id="title">Midnight</h1>
+          <p id="artist" class="artist">Sammy perri</p>
+          <p id="album" class="album">Album Name</p>
+        </div>
+
+        <div class="controls">
+          <div class="timeline">
+            <input id="seek" type="range" min="0" max="1000" value="0" aria-label="Seek through track">
+            <div class="time-row"><span id="current-time">0:00</span><span id="duration">0:00</span></div>
+          </div>
+          <div class="transport">
+            <button id="shuffle" class="icon-button" title="Shuffle" aria-label="Shuffle">⤨</button>
+            <button id="previous" class="icon-button" title="Previous track" aria-label="Previous track">|◀</button>
+            <button id="play" class="play-button" title="Play" aria-label="Play">▶</button>
+            <button id="next" class="icon-button" title="Next track" aria-label="Next track">▶|</button>
+            <button id="repeat" class="icon-button" title="Repeat" aria-label="Repeat">↻</button>
+          </div>
+          <div class="volume-row">
+            <button id="mute" class="volume-icon" aria-label="Mute">♫</button>
+            <input id="volume" type="range" min="0" max="100" value="75" aria-label="Volume">
+            <span id="volume-value">75%</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="playlist-section">
+      <div class="playlist-heading">
+        <h2>Playlist</h2>
+        <span id="playlist-count">03 TRACKS</span>
+      </div>
+      <div id="playlist" class="playlist"></div>
+    </section>
+
+    <footer><span>CLASSIC PLAYER</span><span>MADE FOR MUSIC</span></footer>
+  </main>
+
+  <audio id="audio" preload="metadata"></audio>
+  <script src="script.js"></script>
+</body>
+</html>
